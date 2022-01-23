@@ -1,9 +1,8 @@
 Welcome to the codec wiki!
 
-**Bold** 
-
+**Bold**  
 _Italic_  
 ~~Strikethrough~~  
-`Code` 
-_**Italic Bold**_
-**_Bold Italic_** 
+`Code`  
+_**Italic Bold**_ 
+**_Bold Italic_**   
