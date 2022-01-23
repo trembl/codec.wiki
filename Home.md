@@ -5,5 +5,5 @@ _Italic_
 ~~Strikethrough~~  
 `Code`  
 _**Italic Bold**_, **_Bold Italic_**   
-~~_**Italic Bold Strikethrough**_~~, ~~**_Bold Italic Strikethrough_**~~. 
-~~_**Italic Bold [kjbh](hgjvh)**_~~, ~~**_Bold Italic Strikethrough_**~~. 
+~~_**Italic Bold Strikethrough**_~~, ~~**_Bold Italic Strikethrough_**~~  
+~~_**Italic Bold [Link](hgjvh)**_~~, ~~**_Bold Italic Strikethrough_**~~  
