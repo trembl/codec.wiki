@@ -4,5 +4,5 @@ Welcome to the codec wiki!
 _Italic_  
 ~~Strikethrough~~  
 `Code`  
-_**Italic Bold**_ 
-**_Bold Italic_**   
+_**Italic Bold**_, **_Bold Italic_**   
+~~_**Italic Bold Strikethrough**_~~, ~~**_Bold Italic Strikethrough_**~~. 
